@@ -1,44 +1,45 @@
 <!DOCTYPE html>
 <html>
 <head>
+
 <title>Santosh Store</title>
 
 <style>
 
 body{
 font-family:Arial;
-background:#f3f3f3;
 margin:0;
+background:#f2f2f2;
 }
 
 header{
-background:#131921;
+background:#111;
 color:white;
-padding:15px;
 text-align:center;
+padding:15px;
 }
 
 .category{
 display:flex;
 flex-wrap:wrap;
-gap:10px;
 justify-content:center;
-padding:20px;
+gap:10px;
+background:#ff9900;
+padding:10px;
 }
 
 .category a{
 background:white;
-padding:10px 20px;
-border-radius:6px;
+padding:8px 15px;
 text-decoration:none;
 color:black;
-box-shadow:0 0 5px gray;
+border-radius:5px;
 }
 
 .container{
 display:grid;
 grid-template-columns:repeat(3,1fr);
-gap:20px;
+gap:15px;
 padding:20px;
 }
 
@@ -50,6 +51,18 @@ border-radius:8px;
 box-shadow:0 0 5px gray;
 }
 
+.product img{
+width:100%;
+height:180px;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
 </style>
 
 </head>
@@ -57,42 +70,26 @@ box-shadow:0 0 5px gray;
 <body>
 
 <header>
+
 <h1>Santosh Store</h1>
+
+<p>Online Shopping Store</p>
+
 </header>
 
 <div class="category">
 
-<a href="#men">Men</a>
-<a href="#women">Women</a>
 <a href="#kids">Kids</a>
+
+<a href="#boys">Boys</a>
+
+<a href="#girls">Girls</a>
+
 <a href="#shoes">Shoes</a>
 
-</div>
+<a href="#shirts">Shirts</a>
 
-<h2 id="men" style="text-align:center;">Men Products</h2>
-
-<div class="container">
-
-<div class="product">
-<h3>Men Shirt</h3>
-<p>₹799</p>
-</div>
-
-<div class="product">
-<h3>Men Jeans</h3>
-<p>₹999</p>
-</div>
-
-</div>
-
-<h2 id="women" style="text-align:center;">Women Products</h2>
-
-<div class="container">
-
-<div class="product">
-<h3>Women Dress</h3>
-<p>₹899</p>
-</div>
+<a href="#pants">Pants</a>
 
 </div>
 
@@ -101,22 +98,18 @@ box-shadow:0 0 5px gray;
 <div class="container">
 
 <div class="product">
-<h3>Kids T-Shirt</h3>
+<img src="https://via.placeholder.com/300">
+<h3>Kids T Shirt</h3>
 <p>₹399</p>
 </div>
 
+<div class="product">
+<img src="https://via.placeholder.com/300">
+<h3>Kids Shirt</h3>
+<p>₹499</p>
 </div>
-
-<h2 id="shoes" style="text-align:center;">Shoes</h2>
-
-<div class="container">
 
 <div class="product">
-<h3>Sports Shoes</h3>
-<p>₹1299</p>
-</div>
-
-</div>
-
-</body>
-</html>
+<img src="https://via.placeholder.com/300">
+<h3>Kids Pant</h3>
+<p>₹
