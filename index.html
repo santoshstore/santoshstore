@@ -1,116 +1,240 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html>
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>SantoshClotheHub - Online Store</title>
+<title>Santosh Store</title>
+
 <style>
-body{font-family:Arial, sans-serif;margin:0;background:#f4f4f4}
-header{background:#111;color:#fff;padding:15px;text-align:center}
-nav{display:flex;justify-content:center;background:#333}
-nav a{color:#fff;padding:14px 20px;text-decoration:none}
-nav a:hover{background:#555}
-.hero{padding:50px;text-align:center;background:#e9e9e9}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;padding:30px}
-.card{background:#fff;border-radius:10px;padding:15px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,0.1)}
-.card img{width:100%;border-radius:8px}
-button{background:#111;color:#fff;border:none;padding:10px 15px;border-radius:5px;cursor:pointer}
-button:hover{background:#444}
-#cart{position:fixed;right:10px;top:80px;background:#fff;border:1px solid #ccc;padding:15px;border-radius:10px;width:220px;box-shadow:0 2px 10px rgba(0,0,0,0.2)}
-#cart h3{margin-top:0}
-footer{background:#111;color:#fff;text-align:center;padding:15px;margin-top:20px}
-input{padding:8px;margin:5px 0;width:100%}
+
+body{
+font-family:Arial;
+margin:0;
+background:#f3f3f3;
+}
+
+header{
+background:#131921;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+.search{
+text-align:center;
+padding:10px;
+background:#232f3e;
+}
+
+.search input{
+width:60%;
+padding:10px;
+}
+
+nav{
+background:#ff9900;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+margin:8px;
+color:black;
+text-decoration:none;
+font-weight:bold;
+}
+
+.category{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+padding:15px;
+}
+
+.cat{
+background:white;
+padding:10px 20px;
+border-radius:8px;
+box-shadow:0 0 5px gray;
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+padding:20px;
+}
+
+.product{
+background:white;
+padding:10px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 0 5px gray;
+}
+
+.product img{
+width:100%;
+height:200px;
+}
+
+button{
+background:#28a745;
+color:white;
+border:none;
+padding:10px;
+margin-top:10px;
+cursor:pointer;
+}
+
+footer{
+background:#131921;
+color:white;
+padding:20px;
+text-align:center;
+}
+
 </style>
 </head>
-<body><header>
+
+<body>
+
+<header>
 <h1>Santosh Store</h1>
-<p>Online Clothes Shopping</p>
-</header><nav>
+<p>Online Shopping</p>
+</header>
+
+<div class="search">
+<input type="text" placeholder="Search products...">
+</div>
+
+<nav>
+
 <a href="#">Home</a>
-<a href="#products">Products</a>
-<a href="#contact">Contact</a>
-</nav><section class="hero">
-<h2>Welcome to Santosh Store</h2>
-<p>Best Fashion Deals Online</p>
-</section><div id="cart">
-<h3>Cart</h3>
-<ul id="cartItems"></ul>
-<p><b>Total: ₹<span id="total">0</span></b></p>
-<button onclick="orderWhatsApp()">Order on WhatsApp</button>
-</div><section id="products" class="products"><div class="card">
-<img src="https://via.placeholder.com/200" alt="Shirt">
-<h3>Stylish Shirt</h3>
-<p>₹799</p>
-<button onclick="addToCart('Stylish Shirt',799)">Add to Cart</button>
-</div><div class="card">
-<img src="https://via.placeholder.com/200" alt="Jeans">
-<h3>Blue Jeans</h3>
-<p>₹1299</p>
-<button onclick="addToCart('Blue Jeans',1299)">Add to Cart</button>
-</div><div class="card">
-<img src="https://via.placeholder.com/200" alt="Tshirt">
-<h3>Casual T‑Shirt</h3>
+<a href="#">Men</a>
+<a href="#">Women</a>
+<a href="#">Kids</a>
+<a href="#">Shoes</a>
+<a href="#">Electronics</a>
+<a href="#">Home</a>
+<a href="#">Beauty</a>
+<a href="#">Toys</a>
+
+</nav>
+
+<h2 style="text-align:center;">Categories</h2>
+
+<div class="category">
+
+<div class="cat">Men</div>
+<div class="cat">Women</div>
+<div class="cat">Kids</div>
+<div class="cat">Shoes</div>
+<div class="cat">Shirts</div>
+<div class="cat">Pants</div>
+<div class="cat">Jeans</div>
+<div class="cat">Jackets</div>
+<div class="cat">Electronics</div>
+<div class="cat">Mobile</div>
+<div class="cat">Laptop</div>
+<div class="cat">Beauty</div>
+<div class="cat">Makeup</div>
+<div class="cat">Home & Kitchen</div>
+<div class="cat">Furniture</div>
+<div class="cat">Toys</div>
+<div class="cat">Sports</div>
+<div class="cat">Books</div>
+
+</div>
+
+<h2 style="text-align:center;">Products</h2>
+
+<div class="container">
+
+<div class="product">
+<img src="https://via.placeholder.com/300">
+<h3>T Shirt</h3>
 <p>₹499</p>
-<button onclick="addToCart('Casual T‑Shirt',499)">Add to Cart</button>
-</div></section><section class="hero">
-<h2>Add Your Product</h2>
-<input id="pname" placeholder="Product Name" />
-<input id="pprice" placeholder="Price" />
-<input id="pimg" placeholder="Image URL" />
-<button onclick="addProduct()">Upload Product</button>
-</section><section id="contact" class="hero">
-<h2>Contact Details</h2>
-<p><b>Owner:</b> Santosh Rajpoot</p>
-<p><b>Mobile / WhatsApp:</b> 9129222844</p>
-<p><b>Email:</b> santoshworld432@gmail.com</p>
-<p><b>Address:</b> Tengariha Raja, Post - Kudraha Bazar, PS - Kalwari, District - Basti, Uttar Pradesh</p>
-<p><b>City:</b> Basti</p>
-<p><b>Pincode:</b> 272301</p>
-<p><b>Delivery Area:</b> Kudraha Bazar</p>
-<p><b>UPI Payment:</b> Santoshrajpoot909@oksbi</p>
-</section><footer>
-<p>© 2026 SantoshClotheHub</p>
-</footer><script>
-let cart=[];
+<button>Buy Now</button>
+</div>
 
-function addToCart(name,price){
-cart.push({name,price});
-renderCart();
-}
+<div class="product">
+<img src="https://via.placeholder.com/300">
+<h3>Jeans</h3>
+<p>₹999</p>
+<button>Buy Now</button>
+</div>
 
-function renderCart(){
-let list=document.getElementById("cartItems");
-let total=0;
-list.innerHTML="";
-cart.forEach(item=>{
-let li=document.createElement("li");
-li.textContent=item.name+" - ₹"+item.price;
-list.appendChild(li);
-total+=item.price;
-});
-document.getElementById("total").textContent=total;
-}
+<div class="product">
+<img src="https://via.placeholder.com/300">
+<h3>Shoes</h3>
+<p>₹1299</p>
+<button>Buy Now</button>
+</div>
 
-function orderWhatsApp(){
-let text="Order:%0A";
-cart.forEach(i=>{text+=i.name+" ₹"+i.price+"%0A"});
-let url="https://wa.me/919129222844?text="+text;
-window.open(url);
-}
+<div class="product">
+<img src="https://via.placeholder.com/300">
+<h3>Girls Dress</h3>
+<p>₹899</p>
+<button>Buy Now</button>
+</div>
 
-function addProduct(){
-let name=document.getElementById("pname").value;
-let price=document.getElementById("pprice").value;
-let img=document.getElementById("pimg").value;
+<div class="product">
+<img src="https://via.placeholder.com/300">
+<h3>Jacket</h3>
+<p>₹1499</p>
+<button>Buy Now</button>
+</div>
 
-let div=document.createElement("div");
-div.className="card";
-div.innerHTML=`
-<img src="${img}" />
-<h3>${name}</h3>
-<p>₹${price}</p>
-<button onclick="addToCart('${name}',${price})">Add to Cart</button>`;
+<div class="product">
+<img src="https://via.placeholder.com/300">
+<h3>Kids Wear</h3>
+<p>₹599</p>
+<button>Buy Now</button>
+</div>
 
-document.getElementById("products").appendChild(div);
-}
-</script></body>
+<div class="product">
+<img src="https://via.placeholder.com/300">
+<h3>Watch</h3>
+<p>₹799</p>
+<button>Buy Now</button>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/300">
+<h3>Cap</h3>
+<p>₹299</p>
+<button>Buy Now</button>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/300">
+<h3>Shorts</h3>
+<p>₹399</p>
+<button>Buy Now</button>
+</div>
+
+</div>
+
+<footer>
+
+<h3>Contact Details</h3>
+
+<p>Owner: Santosh Rajpoot</p>
+<p>Mobile / WhatsApp: 9129222844</p>
+<p>Email: santoshworld432@gmail.com</p>
+
+<p>
+Address: Tengariha Raja  
+Post - Kudraha Bazar  
+PS - Kalwari  
+District - Basti  
+Uttar Pradesh  
+Pincode - 272301
+</p>
+
+<p>UPI: Santoshrajpoot909@oksbi</p>
+
+</footer>
+
+</body>
 </html>
